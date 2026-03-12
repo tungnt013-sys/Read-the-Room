@@ -52,7 +52,20 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 flex-wrap justify-end">
+            {/* Build Your Own — coming soon */}
+            <div className="relative">
+              <button
+                disabled
+                className="flex items-center gap-2 bg-white border border-dashed border-gray-300 text-[#9CA3AF] rounded-2xl px-5 py-3 text-sm font-semibold cursor-not-allowed select-none"
+              >
+                <span>✦</span> Build Your Own
+              </button>
+              <span className="absolute -top-2.5 -right-2.5 bg-[#A78BFA] text-white text-[10px] font-bold px-2 py-0.5 rounded-full leading-tight tracking-wide uppercase shadow-sm">
+                Soon
+              </span>
+            </div>
+
             <button
               onClick={handleRandom}
               className="bg-[#0A0A0A] text-white rounded-2xl px-5 py-3 text-sm font-semibold hover:bg-[#1a1a1a] transition-colors whitespace-nowrap"
